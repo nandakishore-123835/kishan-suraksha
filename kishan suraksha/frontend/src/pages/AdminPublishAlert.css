@@ -1,0 +1,25 @@
+.admin-publish .page-title {
+  margin-bottom: 0.25rem;
+}
+
+.admin-publish .page-sub {
+  margin-bottom: 1rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+@media (max-width: 600px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+.success-msg {
+  color: var(--green);
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}

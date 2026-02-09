@@ -1,0 +1,54 @@
+:root {
+  --bg: #f0f7e8;
+  --surface: #ffffff;
+  --green: #2d5a27;
+  --green-light: #4a7c43;
+  --green-dark: #1e3d1a;
+  --gold: #c9a227;
+  --danger: #c0392b;
+  --danger-bg: #fde8e6;
+  --text: #1a1a1a;
+  --text-muted: #5c5c5c;
+  --radius: 12px;
+  --shadow: 0 2px 12px rgba(45, 90, 39, 0.08);
+  --font-sans: 'DM Sans', system-ui, sans-serif;
+  --font-hindi: 'Noto Sans Devanagari', var(--font-sans);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  color: var(--green);
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+}
+
+input, select, textarea {
+  font-family: inherit;
+}
+
+/* Hindi / local language support */
+[lang="hi"] {
+  font-family: var(--font-hindi);
+}

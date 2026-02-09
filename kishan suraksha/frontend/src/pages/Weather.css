@@ -1,0 +1,78 @@
+.weather-page .page-title {
+  margin-bottom: 0.25rem;
+}
+
+.weather-page .page-sub {
+  margin-bottom: 1.5rem;
+}
+
+.weather-current .weather-main {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  margin: 0.75rem 0;
+}
+
+.weather-temp {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--green-dark);
+}
+
+.weather-desc {
+  font-size: 1rem;
+  color: var(--text-muted);
+}
+
+.weather-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.forecast-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 1rem;
+}
+
+.forecast-day {
+  padding: 0.75rem;
+  background: var(--bg);
+  border-radius: 8px;
+}
+
+.forecast-day strong {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: var(--green-dark);
+}
+
+.forecast-day p {
+  font-size: 0.85rem;
+  margin: 0.2rem 0;
+  color: var(--text-muted);
+}
+
+.weather-desc-sm {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  display: block;
+  margin-top: 0.5rem;
+}
+
+.tip {
+  background: #f5f9f0;
+  border-left: 4px solid var(--gold);
+}
+
+.tip h2 {
+  font-size: 1rem;
+}
+
+.tip p {
+  font-size: 0.9rem;
+  color: var(--text);
+}

@@ -1,0 +1,95 @@
+.admin-sos .page-title {
+  margin-bottom: 0.25rem;
+}
+
+.admin-sos .page-sub {
+  margin-bottom: 1rem;
+}
+
+.admin-sos-loading {
+  color: var(--text-muted);
+  padding: 1rem 0;
+}
+
+.admin-sos-error {
+  color: var(--danger);
+  padding: 0.75rem 0;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.retry-btn {
+  margin-left: 0.25rem;
+}
+
+.sos-list {
+  list-style: none;
+}
+
+.sos-item {
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  border-radius: 8px;
+  background: var(--bg);
+  border-left: 4px solid var(--danger);
+}
+
+.sos-item.status-acknowledged {
+  border-left-color: var(--gold);
+}
+
+.sos-item.status-resolved {
+  border-left-color: var(--green);
+}
+
+.sos-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  margin-bottom: 0.35rem;
+}
+
+.sos-meta time {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.sos-item p {
+  font-size: 0.9rem;
+  margin-bottom: 0.35rem;
+}
+
+.sos-loc {
+  font-size: 0.85rem;
+}
+
+.sos-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.badge {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  font-weight: 600;
+  padding: 0.2rem 0.5rem;
+  border-radius: 6px;
+  background: #eee;
+  color: var(--text-muted);
+}
+
+.status-pending .badge { background: var(--danger-bg); color: var(--danger); }
+.status-acknowledged .badge { background: #fef9e7; color: #b7950b; }
+.status-resolved .badge { background: #e8f5e9; color: var(--green); }
+
+.btn-sm {
+  padding: 0.35rem 0.75rem;
+  font-size: 0.85rem;
+}

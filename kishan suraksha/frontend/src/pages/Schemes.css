@@ -1,0 +1,44 @@
+.schemes-page .page-title {
+  margin-bottom: 0.25rem;
+}
+
+.schemes-page .page-sub {
+  margin-bottom: 1.5rem;
+}
+
+.schemes-list {
+  list-style: none;
+}
+
+.scheme-card {
+  margin-bottom: 1rem;
+}
+
+.scheme-category {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  color: var(--green);
+  font-weight: 600;
+}
+
+.scheme-card h2 {
+  font-size: 1.15rem;
+  margin: 0.35rem 0 0.5rem;
+}
+
+.scheme-desc {
+  color: var(--text);
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.scheme-card p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 0.5rem;
+}
+
+.scheme-link {
+  display: inline-block;
+  margin-top: 0.5rem;
+}
